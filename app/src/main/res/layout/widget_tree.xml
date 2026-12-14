@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0C261D"
+    android:padding="10dp">
+
+    <TextView
+        android:id="@+id/countdown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="До Нового года: 18 дней"
+        android:textColor="#FFD76A"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/tree"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="          ⭐&#10;          🎄&#10;         🎄🎄&#10;        🎄🎄🎄&#10;       🎄🎄🎄🎄&#10;          🪵"
+        android:textSize="27sp"
+        android:gravity="center"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/ornaments"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔴 🟡 🔴 🟡"
+        android:textSize="20sp"
+        android:gravity="center"/>
+
+</LinearLayout>
